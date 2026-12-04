@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Visit Us | Kanha Nursery Jaipur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Sticky Top Navigation Bar -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-name">Kanha Nursery</a>
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            <nav id="nav-menu" class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="plants.html" class="nav-link">Plants</a></li>
+                    <li><a href="care-guide.html" class="nav-link">Care Guide</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="container">
+                <h1>Contact &amp; Visit Us</h1>
+                <p class="lead-text">Drop by our Kalwar Road nursery, call us directly, or send a quick plant enquiry below.</p>
+            </div>
+        </section>
+
+        <!-- Contact Details + Enquiry Form -->
+        <section class="section">
+            <div class="container contact-grid">
+                <!-- Left Column: Nursery Info -->
+                <div class="contact-info-box">
+                    <h2>Visit Kanha Nursery</h2>
+                    <p><strong>Owner:</strong> Amit Meena</p>
+                    <p><strong>Address:</strong> Kanha Nursery, Kalwar Road, Nearby Manchwa, 303706 - Jaipur, Rajasthan</p>
+                    <p><strong>Opening Hours:</strong> Monday to Sunday, 9:00 AM - 8:00 PM</p>
+                    <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919761406979">+91 97614 06979</a></p>
+
+                    <div class="cta-group contact-actions">
+                        <a href="https://maps.app.goo.gl/t3DgFPfQPMhkXmWu6?g_st=awb" class="btn btn-primary" target="_blank">Open in Google Maps</a>
+                        <a href="https://wa.me/919761406979?text=Hi%20Kanha%20Nursery%2C%20I%20want%20to%20enquire%20about%20a%20plant." class="btn btn-accent" target="_blank">Chat on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Enquiry Form -->
+                <div class="contact-form-box">
+                    <h2>Send an Enquiry</h2>
+                    <p>Looking for a specific plant or bulk pricing? Fill in your details and we will reach out.</p>
+
+                    <!-- Contact enquiry form validated in script.js with WhatsApp option -->
+                    <form id="contact-form" class="contact-form" action="#">
+                        <div class="form-group">
+                            <label for="customer-name" class="form-label">Your Name</label>
+                            <input type="text" id="customer-name" name="name" class="form-input" placeholder="Enter your full name" minlength="2" maxlength="60" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-phone" class="form-label">Phone / WhatsApp Number</label>
+                            <input type="text" id="customer-phone" name="phone" class="form-input" placeholder="e.g. +91 98765 43210" minlength="10" maxlength="15" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-message" class="form-label">Your Message</label>
+                            <input type="text" id="customer-message" name="message" class="form-input" placeholder="Tell us which plants you are looking for" minlength="5" maxlength="300" required>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" id="submit-enquiry-btn" class="btn btn-primary">Send Enquiry</button>
+                            <a href="https://wa.me/919761406979?text=Hi%20Kanha%20Nursery%2C%20I%20want%20to%20enquire%20about%20a%20plant." class="btn btn-secondary" target="_blank">Or Chat on WhatsApp</a>
+                        </div>
+
+                        <p id="form-status" class="form-status hidden"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2 class="footer-heading">Kanha Nursery</h2>
+                <p>Serving Jaipur with 1,000+ categories of healthy indoor, outdoor, flowering, and air-purifying plants for over 3 years.</p>
+            </div>
+            <div>
+                <h2 class="footer-heading">Quick Links</h2>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="plants.html">Plants Catalogue</a></li>
+                    <li><a href="care-guide.html">Plant Care Guide</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact &amp; Visit Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-heading">Visit &amp; Contact</h2>
+                <p>Kalwar Road, Nearby Manchwa, 303706 - Jaipur, Rajasthan</p>
+                <p>Hours: Mon - Sun, 9:00 AM - 8:00 PM</p>
+                <p>Phone / WhatsApp: <a href="tel:+919761406979">+91 97614 06979</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kanha Nursery, Jaipur. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919761406979?text=Hi%20Kanha%20Nursery%2C%20I%20want%20to%20enquire%20about%20a%20plant." class="sticky-whatsapp" target="_blank">WhatsApp Us</a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
